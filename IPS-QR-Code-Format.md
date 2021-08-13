@@ -34,3 +34,8 @@ http://https://www.nbs.rs/internet/latinica/15/mediji/vesti/20180507_preporuke_Q
 Svako polje navodi se kao par definisanog taga i sadržaja tog polja. Polja se razdvajaju
 delimiterom – uspravnom crtom (|). Poslednje polje u sadržaju predstavlja kraj zapisa.
 Delimiter ne sme biti deo sadržaja polja. Ako ne sadrže vrednost, tagovi opcionih polja se ne navode u QR kodu.
+
+#### Primer tekstualnog sadržaja QR koda
+```
+K:PR|V:01|C:1|R:123456789012345678|I:RSD9999,|N:Primalac uplate DOO, BEOGRAD|RP:T123456721100000001|SF:263|S:OSTALI TRANSFERI
+```
