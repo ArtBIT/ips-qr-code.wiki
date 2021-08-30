@@ -5,9 +5,7 @@ Elementi naloga za prenos prikazani u QR kodu [PDF Izvor](https://web.archive.or
 Ostali izvori:
 
 https://web.archive.org/web/20200929100311/https://www.nbs.rs/sr/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/index.html
-https://www.nbs.rs/internet/latinica/20/plp/odluka_transfer_2018_prilog.pdf
-http://https://www.nbs.rs/internet/latinica/15/mediji/vesti/20180507_preporuke_QRkod.pdf
-
+https://web.archive.org/web/20210812004310/https://nbs.rs/QRcode/info_g.html
 
 
 ### Opis elemenata:
