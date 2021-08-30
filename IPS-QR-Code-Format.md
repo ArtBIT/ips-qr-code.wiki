@@ -5,6 +5,7 @@ Elementi naloga za prenos prikazani u QR kodu [PDF Izvor](https://web.archive.or
 Ostali izvori:
 
 https://web.archive.org/web/20200929100311/https://www.nbs.rs/sr/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/index.html
+
 https://web.archive.org/web/20210812004310/https://nbs.rs/QRcode/info_g.html
 
 
