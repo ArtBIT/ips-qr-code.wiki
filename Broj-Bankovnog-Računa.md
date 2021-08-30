@@ -28,3 +28,5 @@ Kontrolni broj se može izračunati po međunarodnom standardu [ISO 7064, МОО
     
     console.log(generisiBankovniRacun(123, 456789));
     // 123-456789-78
+
+Izvor https://web.archive.org/web/20210727024722/https://www.nbs.rs/export/sites/NBS_site/documents/propisi/propisi-ps/jedinstvena_struktura_tekucih_racuna.pdf
